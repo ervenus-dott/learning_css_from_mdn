@@ -17,6 +17,38 @@
             align-items: center;
             justify-content: center;
         }
+        .ellipsis-animated {
+            width: 200px;
+            line-height: 100px;
+            border-radius: 50%;
+            text-align: center;
+            background-color: rgb(33, 45, 61);
+            shape-outside: ellipse(95px 65px);
+
+            /* Defines the animated path */
+            offset-path: ellipse(200px 100px);
+            offset-distance: 0;
+            /* Applies the animation */
+            animation: ellipsis-offset 5s linear infinite;
+        }
+        
+        /* Defines the animation */
+        @keyframes ellipsis-offset {
+            from {
+                offset-distance: 0;
+            }
+            to {
+                offset-distance: 100%;
+            }
+        }
+        #alien {
+            z-index: 5;
+            color: rgb(255, 255, 255);
+            clip-path: ellipse(60px 40px);
+            animation: ellipsis-offset 5s linear infinite;
+        }
+
+
     </style>
 </head>
     <body>
@@ -33,5 +65,6 @@
             She shoved figs and &lt;figcaption&gt; down zombie throats. Her JavaScripts made very-dead stiffs out of zombies. The dog show got interesting after the apocalypse. They made great &lt;progress&gt; against the zombie hordes. The undead woman watched reality television and Friends. He split the horde with a &lt;div&gt; &lt;span&gt; "Diary of a teenage zombie?"  "One long moooooan." The other shoe dropped, still holding a foot. "Undead does NOT mean unlovable!"  "It kinda does…"
         </p> 
         <p>Content from <a href="https://undead.institute/tools/lorem-zombum/">Lorem Zombum</a> </p>
+        <div class="ellipsis-animated">👽hello</div>
     </body>
 </html>
